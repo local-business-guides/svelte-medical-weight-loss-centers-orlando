@@ -18,8 +18,8 @@
 - Weight loss service
 
 ## Guides
-- [Men's Health Physician](https://local-business-guides.github.io/svelte-medical-weight-loss-centers-orlando/men-s-health-physician/): If you are searching for a men's health physician, start with a provider who can hear your concern, review your health history, and explain what care they off
 - [Men's Health Physician Orlando](https://local-business-guides.github.io/svelte-medical-weight-loss-centers-orlando/men-s-health-physician-orlando/): Men's Health Physician Orlando care for weight, energy, and wellness goals. Talk with Svelte Medical Weight Loss Centers and plan your next step today.
+- [Men's Health Physician](https://local-business-guides.github.io/svelte-medical-weight-loss-centers-orlando/men-s-health-physician/): If you are searching for a men's health physician, start with a provider who can hear your concern, review your health history, and explain what care they off
 - [Biote Bioidentical Hormone Optimization for Men](https://local-business-guides.github.io/svelte-medical-weight-loss-centers-orlando/biote-bioidentical-hormone-optimization-for-men/): If you are asking about biote bioidentical hormone optimization for men, it usually means a medical review of symptoms and hormone testing, followed by a
 - [Testosterone Replacement Therapy](https://local-business-guides.github.io/svelte-medical-weight-loss-centers-orlando/testosterone-replacement-therapy/): If you are asking about testosterone replacement therapy, it is a prescription treatment that may be appropriate for adults with symptoms and consistently low
 - [Hormone Level Testing for Men](https://local-business-guides.github.io/svelte-medical-weight-loss-centers-orlando/hormone-level-testing-for-men/): If you are asking about hormone level testing for men, the right starting point is a clinician reviewing your symptoms and health history before choosing bloo
@@ -62,4 +62,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/svelte-medical-weight-loss-centers-orlando/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/svelte-medical-weight-loss-centers-orlando/news/rss.xml)
-- [Main resource site](https://svelte-orlando-mens-health.localwebsites.chatgpt.site/news/2026-12-13-orlando-men-can-learn-about-biote-hormone-optimization-in)
+- [Main resource site](https://svelte-orlando-mens-health.localwebsites.chatgpt.site)
