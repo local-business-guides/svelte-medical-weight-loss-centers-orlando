@@ -18,7 +18,7 @@
 - Weight loss service
 
 ## Guides
-- [Men's Health Physician Orlando](https://local-business-guides.github.io/svelte-medical-weight-loss-centers-orlando/men-s-health-physician-orlando/): Men's Health Physician Orlando care for weight, energy, and wellness goals. Talk with Svelte Medical Weight Loss Centers and plan your next step today.
+- [Health Consultant Orlando](https://local-business-guides.github.io/svelte-medical-weight-loss-centers-orlando/health-consultant-orlando/): Health consultant Orlando: get physician-led weight and nutrition guidance tailored to your goals. Call Svelte Medical Weight Loss Centers in Orlando.
 - [Men's Health Physician](https://local-business-guides.github.io/svelte-medical-weight-loss-centers-orlando/men-s-health-physician/): If you are searching for a men's health physician, start with a provider who can hear your concern, review your health history, and explain what care they off
 - [Biote Bioidentical Hormone Optimization for Men](https://local-business-guides.github.io/svelte-medical-weight-loss-centers-orlando/biote-bioidentical-hormone-optimization-for-men/): If you are asking about biote bioidentical hormone optimization for men, it usually means a medical review of symptoms and hormone testing, followed by a
 - [Testosterone Replacement Therapy](https://local-business-guides.github.io/svelte-medical-weight-loss-centers-orlando/testosterone-replacement-therapy/): If you are asking about testosterone replacement therapy, it is a prescription treatment that may be appropriate for adults with symptoms and consistently low
@@ -33,7 +33,7 @@
 - [Can I Book a Men's Health Consultation in Orlando?](https://local-business-guides.github.io/svelte-medical-weight-loss-centers-orlando/can-i-book-a-men-s-health-consultation-in-orlando/): If you are asking, "can i book a men's health consultation in orlando?" Yes, you can contact a local clinic to ask about booking and confirm the clinician's
 - [What to Ask Before Choosing a Men's Clinic in Orlando?](https://local-business-guides.github.io/svelte-medical-weight-loss-centers-orlando/what-to-ask-before-choosing-a-men-s-clinic-in-orlando/): If you're asking what to ask before choosing a men's clinic in Orlando, start with who will assess you, what care the clinic provides, and how it handles
 - [Urgent Men's Health Appointment in Orlando](https://local-business-guides.github.io/svelte-medical-weight-loss-centers-orlando/urgent-men-s-health-appointment-in-orlando/): For an urgent men's health appointment in Orlando, call a local clinic and ask whether a clinician can assess your concern soon, including today.
-- [Health Consultant Orlando](https://local-business-guides.github.io/svelte-medical-weight-loss-centers-orlando/health-consultant-orlando/): Health consultant Orlando: get physician-led weight and nutrition guidance tailored to your goals. Call Svelte Medical Weight Loss Centers in Orlando.
+- [Men's Health Physician Orlando](https://local-business-guides.github.io/svelte-medical-weight-loss-centers-orlando/men-s-health-physician-orlando/): Men's Health Physician Orlando care for weight, energy, and wellness goals. Talk with Svelte Medical Weight Loss Centers and plan your next step today.
 - [Nutritionist Orlando: Find the Right Kind of Support](https://local-business-guides.github.io/svelte-medical-weight-loss-centers-orlando/nutritionist-orlando/): Nutritionist Orlando support with practical, physician-supervised guidance in Orlando. Call Svelte Medical Weight Loss Centers to discuss your options.
 - [Testosterone Replacement Therapy Orlando](https://local-business-guides.github.io/svelte-medical-weight-loss-centers-orlando/testosterone-replacement-therapy-orlando/): Testosterone Replacement Therapy Orlando questions? Learn about physician-guided options and Biote hormone optimization. Call Svelte to discuss next steps.
 - [Hormone Level Testing for Men Orlando | Svelte](https://local-business-guides.github.io/svelte-medical-weight-loss-centers-orlando/hormone-level-testing-for-men-orlando/): Hormone Level Testing for Men Orlando: Discuss your concerns with a physician and learn what evaluation may fit. Call Svelte Medical Weight Loss Centers today
@@ -62,4 +62,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/svelte-medical-weight-loss-centers-orlando/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/svelte-medical-weight-loss-centers-orlando/news/rss.xml)
-- [Main resource site](https://svelte-orlando-mens-health.localwebsites.chatgpt.site)
+- [Main resource site](https://svelte-medical-orlando-care.localwebsites.chatgpt.site)
